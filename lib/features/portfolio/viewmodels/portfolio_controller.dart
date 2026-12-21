@@ -417,6 +417,8 @@ I work across Flutter, Dart, GetX, BLoC, REST APIs, Firebase, Supabase, and scal
       role: 'Flutter Developer',
       company: 'Softvence Agency',
       period: '1 Year, 1 Month',
+      employmentType: 'Full-Time',
+      location: 'Dhaka, Bangladesh',
       companyUrl: 'https://softvence.agency/',
       description:
           'Developed and maintained cross-platform iOS and Android applications using Flutter and Dart across four production and TestFlight releases.',
@@ -426,6 +428,15 @@ I work across Flutter, Dart, GetX, BLoC, REST APIs, Firebase, Supabase, and scal
         'Implemented real-time features including GPS tracking, in-app chat, fare bidding, and wallet/payment workflows.',
         'Debugged production issues, validated API responses, and improved app reliability.',
         'Collaborated with development and design teams using Git, GitHub, GitLab, and Figma.',
+      ],
+      stack: [
+        'Flutter',
+        'Dart',
+        'GetX',
+        'REST APIs',
+        'Firebase',
+        'Git & GitLab',
+        'Figma',
       ],
     ),
   ];

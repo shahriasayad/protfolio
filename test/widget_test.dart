@@ -30,6 +30,9 @@ void main() {
     expect(find.text('Get in Touch'), findsOneWidget);
     expect(find.text('Explore Projects'), findsOneWidget);
     expect(find.text('Softvence Agency'), findsOneWidget);
+    expect(find.text('ROLE 01'), findsOneWidget);
+    expect(find.text('1 Year, 1 Month'), findsOneWidget);
+    expect(find.text('KEY CONTRIBUTIONS'), findsOneWidget);
     expect(find.text('Taco Client'), findsOneWidget);
     expect(find.text('Taco Conductor'), findsOneWidget);
     expect(find.text('Florida Yacht Trader'), findsOneWidget);
