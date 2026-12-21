@@ -4,6 +4,7 @@ class IconPaths {
   static const String socketIo = 'assets/icons/Socket.io.png';
   static const String androidStudio = 'assets/icons/androidstudio.png';
   static const String api = 'assets/icons/api.png';
+  static const String bloc = 'assets/icons/bloc.png';
   static const String dart = 'assets/icons/dart.png';
   static const String firebase = 'assets/icons/firebase.png';
   static const String figma = 'assets/icons/figma.png';
@@ -17,8 +18,10 @@ class IconPaths {
   static const String postman = 'assets/icons/postman.png';
   static const String python = 'assets/icons/python.png';
   static const String sharedPreferences = 'assets/icons/sharedpreferences.png';
+  static const String supabase = 'assets/icons/supabase.png';
   static const String swagger = 'assets/icons/swagger.png';
   static const String vsCode = 'assets/icons/vscode.png';
+  static const String xcode = 'assets/icons/Xcode.png';
 }
 
 class ImagePaths {

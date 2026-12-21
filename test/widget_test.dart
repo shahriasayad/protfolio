@@ -39,12 +39,21 @@ void main() {
     expect(find.text('Agora Connect'), findsWidgets);
     expect(find.text('Meal Khata'), findsWidgets);
     expect(find.text('BdCalling Academy'), findsOneWidget);
+    expect(find.text('Xcode'), findsOneWidget);
+    expect(find.text('BLoC'), findsOneWidget);
+    expect(find.text('Supabase'), findsOneWidget);
+    expect(find.text('SharedPreferences'), findsOneWidget);
+    expect(find.text('MVC / MVVM / Clean Architecture'), findsOneWidget);
+    expect(find.text('19 CAPABILITIES'), findsOneWidget);
     expect(find.textContaining('Uttara University (UU)'), findsOneWidget);
     expect(find.text('Send Message'), findsOneWidget);
 
     final ctrl = Get.find<PortfolioController>();
     expect(ctrl.liveApps.length, 4);
+    expect(ctrl.liveApps.first.title, 'Florida Yacht Trader');
     expect(ctrl.heroStats.first.value, '4');
+    expect(ctrl.heroStats[1].value, '26');
+    expect(ctrl.skills.length + ctrl.tools.length, 26);
     expect(ctrl.scrollController.offset, 0.0);
 
     // Tap TopNav "Contact" link and verify scroll jumps down

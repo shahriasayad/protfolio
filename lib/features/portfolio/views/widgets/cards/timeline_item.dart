@@ -142,6 +142,48 @@ class TimelineItem extends StatelessWidget {
                             color: AppTokens.textSecondary,
                           ),
                         ),
+                        if (item.highlights.isNotEmpty) ...[
+                          const SizedBox(height: AppTokens.s14),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              for (
+                                var i = 0;
+                                i < item.highlights.length;
+                                i++
+                              ) ...[
+                                Row(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Padding(
+                                      padding: const EdgeInsets.only(top: 2),
+                                      child: Text(
+                                        '→',
+                                        style: AppTextStyles.mono(
+                                          fontSize: 11,
+                                          color: AppTokens.accent,
+                                        ),
+                                      ),
+                                    ),
+                                    const SizedBox(width: AppTokens.s8),
+                                    Expanded(
+                                      child: Text(
+                                        item.highlights[i],
+                                        style: AppTextStyles.body(
+                                          fontSize: 13.5,
+                                          color: AppTokens.textSecondary,
+                                          height: 1.5,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                if (i < item.highlights.length - 1)
+                                  const SizedBox(height: AppTokens.s8),
+                              ],
+                            ],
+                          ),
+                        ],
                       ],
                     ),
                   ),

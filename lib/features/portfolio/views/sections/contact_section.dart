@@ -98,7 +98,8 @@ class _ContactNarrative extends StatelessWidget {
           const _ContactTrustBullet(
             icon: Icons.public_outlined,
             title: 'Remote-friendly',
-            subtitle: 'Open to freelance and product-focused collaborations.',
+            subtitle:
+                'Based in Dhaka, Bangladesh — open to freelance and remote product collaborations.',
           ),
           const SizedBox(height: AppTokens.s24),
           const Divider(height: 1, color: AppTokens.border),

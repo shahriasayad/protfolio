@@ -39,15 +39,17 @@ class AboutSection extends StatelessWidget {
         const SizedBox(height: AppTokens.s28),
         const _SpecRow(
           label: 'CORE STACK',
-          value: 'Flutter · Dart · GetX · REST APIs · Firebase',
+          value: 'Flutter · Dart · GetX · BLoC · REST APIs · Firebase · Supabase',
         ),
         const _SpecRow(
           label: 'FOCUS AREAS',
-          value: 'Clean architecture, responsive UI systems, production speed',
+          value:
+              'MVC, MVVM & Clean Architecture, responsive UI systems, real-time features',
         ),
         const _SpecRow(
           label: 'DELIVERY',
-          value: 'End-to-end execution from Figma specs to App Store & Play Store',
+          value:
+              'End-to-end execution from Figma specs to App Store, Google Play & TestFlight',
           isLast: true,
         ),
       ],

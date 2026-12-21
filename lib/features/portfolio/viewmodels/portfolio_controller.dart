@@ -59,8 +59,8 @@ class PortfolioController extends GetxController {
       'I build fast, cross-platform apps that feel native on every device.'.obs;
   final bio =
       '''
-I'm a Flutter developer focused on building clean, reliable, and user-friendly mobile applications.
-I enjoy turning ideas and designs into functional products and working across the frontend, APIs, and app architecture.
+I'm a Flutter developer with 1+ year of full-time professional experience building and shipping cross-platform mobile applications for iOS and Android.
+I work across Flutter, Dart, GetX, BLoC, REST APIs, Firebase, Supabase, and scalable architectures (MVC, MVVM, Clean Architecture)—having contributed to four real-world apps distributed through Google Play, the Apple App Store, and TestFlight.
 '''
           .obs;
 
@@ -81,7 +81,7 @@ I enjoy turning ideas and designs into functional products and working across th
       accent: AppTokens.statusLive,
     ),
     PortfolioStatModel(
-      value: '18',
+      value: '26',
       label: 'Core skills & tools',
       detail: 'A focused stack for shipping polished mobile products.',
       icon: Icons.layers_outlined,
@@ -104,6 +104,7 @@ I enjoy turning ideas and designs into functional products and working across th
       iconPath: IconPaths.androidStudio,
       role: 'Mobile IDE',
     ),
+    ToolModel(name: 'Xcode', iconPath: IconPaths.xcode, role: 'iOS IDE'),
     ToolModel(
       name: 'IntelliJ IDEA',
       iconPath: IconPaths.intellijIdea,
@@ -139,11 +140,24 @@ I enjoy turning ideas and designs into functional products and working across th
       iconPath: IconPaths.dart,
     ),
     SkillModel(
+      name: 'MVC / MVVM / Clean Architecture',
+      proficiency: 0.88,
+      category: 'Mobile Development',
+      icon: Icons.architecture_outlined,
+    ),
+    SkillModel(
       name: 'GetX',
       proficiency: 0.95,
       category: 'State Management & Data',
       icon: Icons.settings,
       iconPath: IconPaths.getx,
+    ),
+    SkillModel(
+      name: 'BLoC',
+      proficiency: 0.85,
+      category: 'State Management & Data',
+      icon: Icons.account_tree_outlined,
+      iconPath: IconPaths.bloc,
     ),
     SkillModel(
       name: 'Hive',
@@ -153,24 +167,18 @@ I enjoy turning ideas and designs into functional products and working across th
       iconPath: IconPaths.hive,
     ),
     SkillModel(
-      name: 'Shared Preference',
+      name: 'SharedPreferences',
       proficiency: 0.88,
       category: 'State Management & Data',
       icon: Icons.save,
       iconPath: IconPaths.sharedPreferences,
     ),
     SkillModel(
-      name: 'WebRTC / Agora',
+      name: 'REST APIs',
       proficiency: 0.85,
       category: 'Backend Services',
-      icon: Icons.video_call_outlined,
-    ),
-    SkillModel(
-      name: 'Socket.io',
-      proficiency: 0.75,
-      category: 'Backend Services',
-      icon: Icons.sync,
-      iconPath: IconPaths.socketIo,
+      icon: Icons.api,
+      iconPath: IconPaths.api,
     ),
     SkillModel(
       name: 'Firebase',
@@ -180,11 +188,30 @@ I enjoy turning ideas and designs into functional products and working across th
       iconPath: IconPaths.firebase,
     ),
     SkillModel(
-      name: 'REST API',
+      name: 'Supabase',
+      proficiency: 0.80,
+      category: 'Backend Services',
+      icon: Icons.bolt_outlined,
+      iconPath: IconPaths.supabase,
+    ),
+    SkillModel(
+      name: 'Socket.IO',
+      proficiency: 0.75,
+      category: 'Backend Services',
+      icon: Icons.sync,
+      iconPath: IconPaths.socketIo,
+    ),
+    SkillModel(
+      name: 'WebRTC / Agora',
       proficiency: 0.85,
       category: 'Backend Services',
-      icon: Icons.api,
-      iconPath: IconPaths.swagger,
+      icon: Icons.video_call_outlined,
+    ),
+    SkillModel(
+      name: 'Push Notifications & Auth',
+      proficiency: 0.85,
+      category: 'Backend Services',
+      icon: Icons.notifications_active_outlined,
     ),
     SkillModel(
       name: 'Git',
@@ -194,6 +221,13 @@ I enjoy turning ideas and designs into functional products and working across th
       iconPath: IconPaths.git,
     ),
     SkillModel(
+      name: 'GitHub',
+      proficiency: 0.95,
+      category: 'Version Control',
+      icon: Icons.code,
+      iconPath: IconPaths.github,
+    ),
+    SkillModel(
       name: 'GitLab',
       proficiency: 0.85,
       category: 'Version Control',
@@ -201,11 +235,16 @@ I enjoy turning ideas and designs into functional products and working across th
       iconPath: IconPaths.gitlab,
     ),
     SkillModel(
-      name: 'GitHub',
-      proficiency: 0.95,
-      category: 'Version Control',
-      icon: Icons.code,
-      iconPath: IconPaths.github,
+      name: 'Google Play & App Store',
+      proficiency: 0.90,
+      category: 'App Distribution',
+      icon: Icons.storefront_outlined,
+    ),
+    SkillModel(
+      name: 'TestFlight',
+      proficiency: 0.90,
+      category: 'App Distribution',
+      icon: Icons.flight_takeoff_rounded,
     ),
     SkillModel(
       name: 'Python',
@@ -218,32 +257,6 @@ I enjoy turning ideas and designs into functional products and working across th
 
   // ── Live Apps ──────────────────────────────────────────────
   final liveApps = const <LiveAppModel>[
-    LiveAppModel(
-      title: 'Taco Client',
-      description: 'Ride & parcel booking app with real-time tracking.',
-      features: [
-        'Ride & parcel booking',
-        'Real-time GPS tracking',
-        'Fare bidding/negotiation',
-        'Wallet & payments',
-        'Chat & support',
-      ],
-      coverImagePath: ImagePaths.tacoClientCover,
-      testFlightLink: 'https://testflight.apple.com/join/qtw85aeg',
-    ),
-    LiveAppModel(
-      title: 'Taco Conductor',
-      description: 'Driver companion app for ride management.',
-      features: [
-        'Ride & parcel requests',
-        'Real-time bidding',
-        'Navigation & trip tracking',
-        'Earnings & wallet',
-        'Vehicle/profile management',
-      ],
-      coverImagePath: ImagePaths.tacoConductorCover,
-      testFlightLink: 'https://testflight.apple.com/join/ap6qyAFS',
-    ),
     LiveAppModel(
       title: 'Florida Yacht Trader',
       description:
@@ -278,6 +291,33 @@ I enjoy turning ideas and designs into functional products and working across th
           'https://apps.apple.com/us/app/jupiter-marine-sales/id6765932719',
       playStoreLink:
           'https://play.google.com/store/apps/details?id=com.jupitermarinesales.diaz',
+    ),
+    LiveAppModel(
+      title: 'Taco Client',
+      description: 'Ride & parcel booking app with real-time tracking.',
+      features: [
+        'Ride & parcel booking',
+        'Real-time GPS tracking',
+        'Fare bidding/negotiation',
+        'Push notifications',
+        'Wallet & payments',
+        'In-app chat & support',
+      ],
+      coverImagePath: ImagePaths.tacoClientCover,
+      testFlightLink: 'https://testflight.apple.com/join/qtw85aeg',
+    ),
+    LiveAppModel(
+      title: 'Taco Conductor',
+      description: 'Driver companion app for ride management.',
+      features: [
+        'Ride & parcel requests',
+        'Real-time bidding',
+        'Navigation & trip tracking',
+        'Earnings & wallet',
+        'Vehicle/profile management',
+      ],
+      coverImagePath: ImagePaths.tacoConductorCover,
+      testFlightLink: 'https://testflight.apple.com/join/ap6qyAFS',
     ),
   ];
 
@@ -374,12 +414,19 @@ I enjoy turning ideas and designs into functional products and working across th
   // ── Experience ─────────────────────────────────────────────
   final experience = const <ExperienceModel>[
     ExperienceModel(
-      role: 'Flutter App Developer',
+      role: 'Flutter Developer',
       company: 'Softvence Agency',
       period: '1 Year, 1 Month',
       companyUrl: 'https://softvence.agency/',
       description:
-          'Built and maintained cross-platform mobile apps using Flutter. Focused on clean architecture, performance, and responsive UI.',
+          'Developed and maintained cross-platform iOS and Android applications using Flutter and Dart across four production and TestFlight releases.',
+      highlights: [
+        'Built responsive UIs from Figma specs with GetX and structured architectures (MVC, MVVM, Clean Architecture).',
+        'Integrated REST APIs, Firebase, push notifications, and third-party backend services.',
+        'Implemented real-time features including GPS tracking, in-app chat, fare bidding, and wallet/payment workflows.',
+        'Debugged production issues, validated API responses, and improved app reliability.',
+        'Collaborated with development and design teams using Git, GitHub, GitLab, and Figma.',
+      ],
     ),
   ];
 
@@ -480,7 +527,8 @@ I enjoy turning ideas and designs into functional products and working across th
     final context = key.currentContext;
     if (context == null) return;
 
-    final disableAnimations = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    final disableAnimations =
+        MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     Scrollable.ensureVisible(
       context,
       duration: disableAnimations
@@ -498,7 +546,9 @@ I enjoy turning ideas and designs into functional products and working across th
   }) async {
     await _service.openExternalUrl(
       url,
-      mode: external ? LaunchMode.externalApplication : LaunchMode.platformDefault,
+      mode: external
+          ? LaunchMode.externalApplication
+          : LaunchMode.platformDefault,
       errorMessage: errorMessage,
     );
   }
@@ -510,10 +560,8 @@ I enjoy turning ideas and designs into functional products and working across th
     toastMessage: 'Email copied to clipboard',
   );
 
-  Future<void> downloadCV() => _service.openExternalUrl(
-    cvUrl,
-    errorMessage: 'Could not download CV.',
-  );
+  Future<void> downloadCV() =>
+      _service.openExternalUrl(cvUrl, errorMessage: 'Could not download CV.');
 
   String? validateEmail(String? value) => _service.validateEmail(value);
 

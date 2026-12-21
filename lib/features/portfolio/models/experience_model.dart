@@ -3,6 +3,7 @@ class ExperienceModel {
   final String company;
   final String period;
   final String description;
+  final List<String> highlights;
   final String? companyUrl;
 
   const ExperienceModel({
@@ -10,6 +11,7 @@ class ExperienceModel {
     required this.company,
     required this.period,
     required this.description,
+    this.highlights = const <String>[],
     this.companyUrl,
   });
 }
