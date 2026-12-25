@@ -39,6 +39,7 @@ class ImagePaths {
   static const String jupiterMarineSalesCover =
       'assets/images/jupiter_marine_sales_cover.png';
   static const String profile2 = 'assets/images/profile2.jpg';
+  static const String profile3 = 'assets/images/profile3.jpeg';
   static const String tacoClientCover = 'assets/images/taco_client_cover.png';
   static const String tacoConductorCover =
       'assets/images/taco_conductor_cover.png';

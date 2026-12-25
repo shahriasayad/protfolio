@@ -53,7 +53,7 @@ class PortfolioController extends GetxController {
   // ── Personal info ──────────────────────────────────────────
   final name = 'Shahria Sayad'.obs;
   final title = 'Flutter Developer'.obs;
-  final imageUrl = ImagePaths.profile2;
+  final imageUrl = ImagePaths.profile3;
 
   final intro =
       'I build fast, cross-platform apps that feel native on every device.'.obs;
